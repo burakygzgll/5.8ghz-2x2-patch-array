@@ -12,9 +12,23 @@ __pycache__/
 *.log
 *.batchinfo/
 
+# KiCad temporary & backup files
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+~*.lck
+*.bak
+
 # Local KiCad export helper (kept local only)
 scripts/export_kicad_dxf.py
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
 
 # OS & Editor
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
