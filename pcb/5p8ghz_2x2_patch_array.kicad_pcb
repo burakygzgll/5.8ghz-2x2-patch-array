@@ -1,0 +1,96 @@
+(kicad_pcb
+  (version 20240108)
+  (generator "hfss_to_kicad_stage5")
+  (generator_version "1.0")
+  (general
+    (thickness 1.6)
+    (legacy_teardrops no)
+  )
+  (paper "A4")
+  (layers
+    (0 "F.Cu" signal)
+    (31 "B.Cu" signal)
+    (36 "B.SilkS" user "B.Silkscreen")
+    (37 "F.SilkS" user "F.Silkscreen")
+    (38 "B.Mask" user)
+    (39 "F.Mask" user)
+    (44 "Edge.Cuts" user)
+  )
+  (setup
+    (pad_to_mask_clearance 0.05)
+    (allow_soldermask_bridges_in_footprints no)
+  )
+  (net 0 "")
+  (net 1 "RF_IN")
+  (net 2 "GND")
+
+  (gr_rect
+    (start 66.0000 66.0000)
+    (end 134.0000 134.0000)
+    (stroke (width 0.15) (type solid))
+    (fill none)
+    (layer "Edge.Cuts")
+    (uuid "0ccfb11f-b993-4c31-9359-9fec15a15f63")
+  )
+
+  (gr_poly
+    (pts (xy 76.1350 120.3750) (xy 83.0450 120.3750) (xy 83.0450 118.3750) (xy 83.6450 118.3750) (xy 83.6450 124.3550) (xy 94.9550 124.3550) (xy 94.9550 110.5400) (xy 96.9950 110.5400) (xy 96.9950 116.2600) (xy 97.4450 116.2600) (xy 97.4450 127.8550) (xy 98.4600 127.8550) (xy 98.4600 134.0000) (xy 101.5400 134.0000) (xy 101.5400 127.8550) (xy 102.5550 127.8550) (xy 102.5550 116.2600) (xy 103.0050 116.2600) (xy 103.0050 110.5400) (xy 105.0450 110.5400) (xy 105.0450 124.3550) (xy 116.3550 124.3550) (xy 116.3550 118.3750) (xy 116.9550 118.3750) (xy 116.9550 120.3750) (xy 123.8650 120.3750) (xy 123.8650 109.6250) (xy 108.1350 109.6250) (xy 108.1350 120.3750) (xy 115.0450 120.3750) (xy 115.0450 118.3750) (xy 115.6450 118.3750) (xy 115.6450 123.6450) (xy 105.7550 123.6450) (xy 105.7550 94.3550) (xy 116.3550 94.3550) (xy 116.3550 88.3750) (xy 116.9550 88.3750) (xy 116.9550 90.3750) (xy 123.8650 90.3750) (xy 123.8650 79.6250) (xy 108.1350 79.6250) (xy 108.1350 90.3750) (xy 115.0450 90.3750) (xy 115.0450 88.3750) (xy 115.6450 88.3750) (xy 115.6450 93.6450) (xy 105.0450 93.6450) (xy 105.0450 107.4600) (xy 101.3950 107.4600) (xy 101.3950 116.2600) (xy 101.8450 116.2600) (xy 101.8450 127.1450) (xy 98.1550 127.1450) (xy 98.1550 116.2600) (xy 98.6050 116.2600) (xy 98.6050 107.4600) (xy 94.9550 107.4600) (xy 94.9550 93.6450) (xy 84.3550 93.6450) (xy 84.3550 88.3750) (xy 84.9550 88.3750) (xy 84.9550 90.3750) (xy 91.8650 90.3750) (xy 91.8650 79.6250) (xy 76.1350 79.6250) (xy 76.1350 90.3750) (xy 83.0450 90.3750) (xy 83.0450 88.3750) (xy 83.6450 88.3750) (xy 83.6450 94.3550) (xy 94.2450 94.3550) (xy 94.2450 123.6450) (xy 84.3550 123.6450) (xy 84.3550 118.3750) (xy 84.9550 118.3750) (xy 84.9550 120.3750) (xy 91.8650 120.3750) (xy 91.8650 109.6250) (xy 76.1350 109.6250))
+    (stroke (width 0.0) (type solid))
+    (fill solid)
+    (layer "F.Cu")
+    (uuid "1ffce2ae-78cd-43cc-b9dd-69ec50120229")
+  )
+
+  (gr_poly
+    (pts (xy 68.0000 68.0000) (xy 132.0000 68.0000) (xy 132.0000 134.0000) (xy 68.0000 134.0000))
+    (stroke (width 0.0) (type solid))
+    (fill solid)
+    (layer "F.Mask")
+    (uuid "e5433fbc-8430-4846-9eba-d0771025e295")
+  )
+
+  (zone
+    (net 2)
+    (net_name "GND")
+    (layer "B.Cu")
+    (uuid "006cacaf-710f-4d66-b780-e50e4cc182c0")
+    (hatch edge 0.5)
+    (connect_pads (clearance 0.2))
+    (min_thickness 0.25)
+    (fill yes (thermal_gap 0.5) (thermal_bridge_width 0.5))
+    (polygon (pts (xy 66.0000 66.0000) (xy 134.0000 66.0000) (xy 134.0000 134.0000) (xy 66.0000 134.0000)))
+    (filled_polygon (layer "B.Cu") (pts (xy 66.0000 66.0000) (xy 134.0000 66.0000) (xy 134.0000 134.0000) (xy 66.0000 134.0000)))
+  )
+
+  (gr_text "5.8 GHz 2x2 Patch Array | FR-4 1.6mm | 50 Ohm"
+    (at 100.00 131.00)
+    (layer "B.SilkS")
+    (uuid "7288cad6-0dbf-4b2d-996f-d36870118364")
+    (effects (font (size 1.5 1.5) (thickness 0.25)) (justify mirror))
+  )
+
+  (footprint "MountingHole:MountingHole_3.2mm_M3"
+    (layer "F.Cu")
+    (uuid "4255b6bf-c26a-44c0-ba7c-aff51efeb6a5")
+    (at 70.00 130.00)
+    (pad "" np_thru_hole circle (at 0 0) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask") (uuid "8ab428f0-f3b5-4810-a04a-e400a4a9545e"))
+  )
+  (footprint "MountingHole:MountingHole_3.2mm_M3"
+    (layer "F.Cu")
+    (uuid "94713236-fe34-4e59-8e6b-0139e54d7ee5")
+    (at 130.00 130.00)
+    (pad "" np_thru_hole circle (at 0 0) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask") (uuid "e2de079e-8b99-41f7-badb-ad20d3177c0a"))
+  )
+  (footprint "MountingHole:MountingHole_3.2mm_M3"
+    (layer "F.Cu")
+    (uuid "048c32b8-3dda-4371-af28-23a197d74b2f")
+    (at 70.00 70.00)
+    (pad "" np_thru_hole circle (at 0 0) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask") (uuid "b2e62dc0-62be-453b-b602-5f993cd8f75b"))
+  )
+  (footprint "MountingHole:MountingHole_3.2mm_M3"
+    (layer "F.Cu")
+    (uuid "ce1424d0-0994-4c0f-bd35-4eed92281f7e")
+    (at 130.00 70.00)
+    (pad "" np_thru_hole circle (at 0 0) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask") (uuid "c64107f8-dee6-4784-9ded-4e2146e66116"))
+  )
+)

@@ -1,0 +1,20 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+
+# Ansys HFSS heavy simulation results & lock files
+*.aedtresults/
+*.aedb/
+*.pyaedt/
+*.aedt.lock
+*.aedt.auto
+*.log
+*.batchinfo/
+
+# Local KiCad export helper (kept local only)
+scripts/export_kicad_dxf.py
+
+# OS & Editor
+.DS_Store
+Thumbs.db
